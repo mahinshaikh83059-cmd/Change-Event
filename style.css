@@ -1,0 +1,15 @@
+.box > div{
+    height:250px;
+}
+
+h2{
+    color: #1030d3;
+    font-weight:bold;
+}
+
+img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
